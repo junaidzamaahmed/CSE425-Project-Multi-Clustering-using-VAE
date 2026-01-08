@@ -1,0 +1,24 @@
+================================================================================
+CLUSTERING EVALUATION REPORT
+================================================================================
+
+SUMMARY
+--------------------------------------------------------------------------------
+Total methods evaluated: 5
+
+DETAILED RESULTS
+--------------------------------------------------------------------------------
+             method n_clusters n_noise n_samples silhouette_score calinski_harabasz_score davies_bouldin_score
+       VAE + kmeans         10       0       991         0.248166              656.155228             1.134228
+       VAE + dbscan          3     964       991          0.28328               11.645108             1.182286
+VAE + agglomerative         10       0       991         0.170534               629.17206             1.192062
+       PCA + kmeans         10       0       991        -0.041063                 11.2911             3.404387
+PCA + agglomerative         10       0       991          0.25162               13.740926             2.898715
+
+BEST PERFORMING METHODS
+--------------------------------------------------------------------------------
+Best Silhouette Score: VAE + dbscan (0.2833)
+Best Calinski-Harabasz: VAE + kmeans (656.16)
+Best Davies-Bouldin: VAE + kmeans (1.1342)
+
+================================================================================
